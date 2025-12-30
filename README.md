@@ -1,7 +1,7 @@
 # HDLBits_Solution
 
 ## First of all
-This Repo was copyed from [text](https://github.com/Worl0-Creater/Verilog-Practice)
+This Repo was copyed from [linker](https://github.com/Worl0-Creater/Verilog-Practice)
 以下是原作者的“readme"内容:
 
 
